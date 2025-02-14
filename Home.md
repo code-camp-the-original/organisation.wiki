@@ -6,5 +6,6 @@ This site is the landing page for all organisational stuff like gathering locati
 * Seminar Hotel
 * Camping site
 * Large Airbnb
+* My garden ( @culmat )
 * etc
 
