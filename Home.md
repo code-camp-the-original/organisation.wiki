@@ -4,6 +4,7 @@ This site is the landing page for all organisational stuff like gathering locati
 ## Location ideas
 
 * Seminar Hotel
+  * https://www.capsulehotel.ch/standorte/the-lab-luzern/ (~ CHF 80 p.P./Night) -> Groups from 10 Person on might get even better offer
 * Camping site
 * Large Airbnb
 * My garden ( @culmat )
