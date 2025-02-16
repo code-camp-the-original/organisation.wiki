@@ -8,5 +8,7 @@ This site is the landing page for all organisational stuff like gathering locati
 * Camping site
 * Large Airbnb
 * My garden ( @culmat )
+* Chalet
+  * e.g., https://chalet.myswitzerland.com/ferienwohnung/meiringen/neigers-ferienhaus-311962/
 * etc
 
